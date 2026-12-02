@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-11-30T23:48:16.587Z",
+  "scrapedAt": "2026-12-02T08:20:47.393Z",
   "sourceUrl": "https://www.cs.umb.edu/~hdeblois/cs444/f26/",
   "items": [
     {
@@ -1081,8 +1081,8 @@
       "order": 97
     },
     {
-      "id": "4490dd77f9",
-      "text": "proj4 - posted Fri 27 Nov 2026 - Due Thu 10 Dec 2026 at 11:59pm; files to copy in will be posted tomorrow; we will go over the proj4 in class on Tue",
+      "id": "3b690d5f99",
+      "text": "proj4 - posted Fri 27 Nov 2026 - Due Thu 10 Dec 2026 at 11:59pm; files to copy in will be posted tomorrow (ACTUALLY POSTED 1 DEC); we will go over the proj4 in class on Tue",
       "href": "https://www.cs.umb.edu/~hdeblois/cs444/f26/proj4f26POSTED.pdf",
       "color": "#ff0000",
       "tone": "urgent",
@@ -1103,6 +1103,72 @@
       "order": 99
     },
     {
+      "id": "058531bb08",
+      "text": "Timelines are slides 2 and 28 in Ch2",
+      "href": "https://www.cs.umb.edu/~hdeblois/cs444/f26/ch2.pdf",
+      "color": "#ff0000",
+      "tone": "urgent",
+      "toneLabel": "Important update or correction",
+      "category": "slides",
+      "minor": false,
+      "order": 100
+    },
+    {
+      "id": "cc1550cb75",
+      "text": "T&B Fig6-5 p443",
+      "href": "https://www.cs.umb.edu/~hdeblois/cs444/f26/TBp443Fig6-5Solution.png",
+      "color": "#ff0000",
+      "tone": "urgent",
+      "toneLabel": "Important update or correction",
+      "category": "resources",
+      "minor": false,
+      "order": 101
+    },
+    {
+      "id": "fb30748060",
+      "text": "T&B Fig6-3 and 6-4",
+      "href": "https://www.cs.umb.edu/~hdeblois/cs444/f26/TBp442Fig6-3and6-4.png",
+      "color": "#ff0000",
+      "tone": "urgent",
+      "toneLabel": "Important update or correction",
+      "category": "resources",
+      "minor": false,
+      "order": 102
+    },
+    {
+      "id": "1f28317b31",
+      "text": "T&B p441-442",
+      "href": "https://www.cs.umb.edu/~hdeblois/cs444/f26/TBp441-442.png",
+      "color": "#ff0000",
+      "tone": "urgent",
+      "toneLabel": "Important update or correction",
+      "category": "resources",
+      "minor": false,
+      "order": 103
+    },
+    {
+      "id": "6e51705cd9",
+      "text": "T&B: p442",
+      "href": "https://www.cs.umb.edu/~hdeblois/cs444/f26/TBp442.png",
+      "color": "#ff0000",
+      "tone": "urgent",
+      "toneLabel": "Important update or correction",
+      "category": "resources",
+      "minor": false,
+      "order": 104
+    },
+    {
+      "id": "d87f742dce",
+      "text": "T&B: p444",
+      "href": "https://www.cs.umb.edu/~hdeblois/cs444/f26/TBp444.png",
+      "color": "#ff0000",
+      "tone": "urgent",
+      "toneLabel": "Important update or correction",
+      "category": "resources",
+      "minor": false,
+      "order": 105
+    },
+    {
       "id": "db3fedaa23",
       "text": "Week 14:",
       "href": null,
@@ -1111,14 +1177,14 @@
       "toneLabel": "Important update or correction",
       "category": "resources",
       "minor": false,
-      "order": 100
+      "order": 106
     }
   ],
   "syllabus": {
     "href": "https://www.cs.umb.edu/~hdeblois/cs444/f26/syll444f26oct20REV3POSTED.pdf",
     "hash": "24a59717d671f5647ea0a2762449aaa8edecc5b6",
     "revisionLine": "20 Oct 2026 Rev3",
-    "checkedAt": "2026-11-30T23:48:16.587Z"
+    "checkedAt": "2026-12-02T08:20:47.393Z"
   },
   "syllabusChanged": false,
   "scheduleConfirmedFor": "f0cb3660c39af4ad9feddb22f6556cb938e9c179"
