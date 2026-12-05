@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-05T03:56:45.507Z",
+  "scrapedAt": "2026-12-05T18:59:41.268Z",
   "sourceUrl": "https://www.cs.umb.edu/~hdeblois/cs444/f26/",
   "items": [
     {
@@ -1106,9 +1106,9 @@
       "id": "058531bb08",
       "text": "Timelines are slides 2 and 28 in Ch2",
       "href": "https://www.cs.umb.edu/~hdeblois/cs444/f26/ch2.pdf",
-      "color": "#ff0000",
-      "tone": "urgent",
-      "toneLabel": "Important update or correction",
+      "color": "#0000ff",
+      "tone": "reference",
+      "toneLabel": "External textbook / reference",
       "category": "slides",
       "minor": false,
       "order": 100
@@ -1117,9 +1117,9 @@
       "id": "cc1550cb75",
       "text": "T&B Fig6-5 p443",
       "href": "https://www.cs.umb.edu/~hdeblois/cs444/f26/TBp443Fig6-5Solution.png",
-      "color": "#ff0000",
-      "tone": "urgent",
-      "toneLabel": "Important update or correction",
+      "color": "#0000ff",
+      "tone": "reference",
+      "toneLabel": "External textbook / reference",
       "category": "resources",
       "minor": false,
       "order": 101
@@ -1128,9 +1128,9 @@
       "id": "fb30748060",
       "text": "T&B Fig6-3 and 6-4",
       "href": "https://www.cs.umb.edu/~hdeblois/cs444/f26/TBp442Fig6-3and6-4.png",
-      "color": "#ff0000",
-      "tone": "urgent",
-      "toneLabel": "Important update or correction",
+      "color": "#0000ff",
+      "tone": "reference",
+      "toneLabel": "External textbook / reference",
       "category": "resources",
       "minor": false,
       "order": 102
@@ -1139,9 +1139,9 @@
       "id": "1f28317b31",
       "text": "T&B p441-442",
       "href": "https://www.cs.umb.edu/~hdeblois/cs444/f26/TBp441-442.png",
-      "color": "#ff0000",
-      "tone": "urgent",
-      "toneLabel": "Important update or correction",
+      "color": "#0000ff",
+      "tone": "reference",
+      "toneLabel": "External textbook / reference",
       "category": "resources",
       "minor": false,
       "order": 103
@@ -1150,9 +1150,9 @@
       "id": "6e51705cd9",
       "text": "T&B: p442",
       "href": "https://www.cs.umb.edu/~hdeblois/cs444/f26/TBp442.png",
-      "color": "#ff0000",
-      "tone": "urgent",
-      "toneLabel": "Important update or correction",
+      "color": "#0000ff",
+      "tone": "reference",
+      "toneLabel": "External textbook / reference",
       "category": "resources",
       "minor": false,
       "order": 104
@@ -1161,9 +1161,9 @@
       "id": "d87f742dce",
       "text": "T&B: p444",
       "href": "https://www.cs.umb.edu/~hdeblois/cs444/f26/TBp444.png",
-      "color": "#ff0000",
-      "tone": "urgent",
-      "toneLabel": "Important update or correction",
+      "color": "#0000ff",
+      "tone": "reference",
+      "toneLabel": "External textbook / reference",
       "category": "resources",
       "minor": false,
       "order": 105
@@ -1183,9 +1183,9 @@
       "id": "d95daab018",
       "text": "Review IS POSTED, practice questions are included",
       "href": "https://www.cs.umb.edu/~hdeblois/cs444/f26/t2rev-part2.pdf",
-      "color": "#ff0000",
-      "tone": "urgent",
-      "toneLabel": "Important update or correction",
+      "color": "#0000ff",
+      "tone": "reference",
+      "toneLabel": "External textbook / reference",
       "category": "resources",
       "minor": false,
       "order": 107
@@ -1194,12 +1194,23 @@
       "id": "2c4a702dab",
       "text": "Review for test2: during class, thurs dec 3",
       "href": "https://www.cs.umb.edu/~hdeblois/cs444/f26/t2rev-part2.pdf",
-      "color": "#ff0000",
-      "tone": "urgent",
-      "toneLabel": "Important update or correction",
+      "color": "#0000ff",
+      "tone": "reference",
+      "toneLabel": "External textbook / reference",
       "category": "resources",
       "minor": false,
       "order": 108
+    },
+    {
+      "id": "9cab92c4b0",
+      "text": "test2 schedule: mon - wed, dec 7 - 9, 2026, instructor office",
+      "href": "https://www.cs.umb.edu/~hdeblois/cs444/f26/t2schedule.pdf",
+      "color": "#ff00ff",
+      "tone": "normal",
+      "toneLabel": null,
+      "category": "resources",
+      "minor": false,
+      "order": 109
     },
     {
       "id": "db3fedaa23",
@@ -1210,14 +1221,36 @@
       "toneLabel": "Important update or correction",
       "category": "resources",
       "minor": false,
-      "order": 109
+      "order": 110
+    },
+    {
+      "id": "0aa79f93d8",
+      "text": "test2 schedule: mon - wed, dec 7 - 9, 2026, instructor office; NO CLASS TUES",
+      "href": "https://www.cs.umb.edu/~hdeblois/cs444/f26/t2schedule.pdf",
+      "color": "#ff00ff",
+      "tone": "normal",
+      "toneLabel": null,
+      "category": "resources",
+      "minor": false,
+      "order": 111
+    },
+    {
+      "id": "f65448b414",
+      "text": "THURS: last class",
+      "href": null,
+      "color": "#ff0000",
+      "tone": "urgent",
+      "toneLabel": "Important update or correction",
+      "category": "resources",
+      "minor": false,
+      "order": 112
     }
   ],
   "syllabus": {
     "href": "https://www.cs.umb.edu/~hdeblois/cs444/f26/syll444f26oct20REV3POSTED.pdf",
     "hash": "24a59717d671f5647ea0a2762449aaa8edecc5b6",
     "revisionLine": "20 Oct 2026 Rev3",
-    "checkedAt": "2026-12-05T03:56:45.507Z"
+    "checkedAt": "2026-12-05T18:59:41.268Z"
   },
   "syllabusChanged": false,
   "scheduleConfirmedFor": "f0cb3660c39af4ad9feddb22f6556cb938e9c179"
