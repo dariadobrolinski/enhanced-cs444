@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-07T03:52:37.289Z",
+  "scrapedAt": "2026-12-08T00:08:28.284Z",
   "sourceUrl": "https://www.cs.umb.edu/~hdeblois/cs444/f26/",
   "items": [
     {
@@ -1235,6 +1235,17 @@
       "order": 111
     },
     {
+      "id": "531e0dbdb1",
+      "text": "GrapheneOS - an interesting OS from 2016, built on Android",
+      "href": "https://en.wikipedia.org/wiki/GrapheneOS",
+      "color": "#ff0000",
+      "tone": "urgent",
+      "toneLabel": "Important update or correction",
+      "category": "resources",
+      "minor": false,
+      "order": 112
+    },
+    {
       "id": "f65448b414",
       "text": "THURS: last class",
       "href": null,
@@ -1243,14 +1254,14 @@
       "toneLabel": "Important update or correction",
       "category": "resources",
       "minor": false,
-      "order": 112
+      "order": 113
     }
   ],
   "syllabus": {
     "href": "https://www.cs.umb.edu/~hdeblois/cs444/f26/syll444f26oct20REV3POSTED.pdf",
     "hash": "24a59717d671f5647ea0a2762449aaa8edecc5b6",
     "revisionLine": "20 Oct 2026 Rev3",
-    "checkedAt": "2026-12-07T03:52:37.289Z"
+    "checkedAt": "2026-12-08T00:08:28.283Z"
   },
   "syllabusChanged": false,
   "scheduleConfirmedFor": "f0cb3660c39af4ad9feddb22f6556cb938e9c179"
