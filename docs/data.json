@@ -1,7 +1,18 @@
 {
-  "scrapedAt": "2026-12-11T03:58:46.137Z",
+  "scrapedAt": "2026-12-12T03:50:31.975Z",
   "sourceUrl": "https://www.cs.umb.edu/~hdeblois/cs444/f26/",
   "items": [
+    {
+      "id": "5b905562e4",
+      "text": "SyllabusRev4 posted 10 dec 2026 allow one late proj submission with no late penalty",
+      "href": "https://www.cs.umb.edu/~hdeblois/cs444/f26/syll444f26dec10POSTED.pdf",
+      "color": "#ff0000",
+      "tone": "urgent",
+      "toneLabel": "Important update or correction",
+      "category": "syllabus",
+      "minor": false,
+      "order": 0
+    },
     {
       "id": "5c42052757",
       "text": "SyllabusREV3 reposted oct 20 2026 combine groups, fix schedule, change late policy",
@@ -11,7 +22,7 @@
       "toneLabel": "Important update or correction",
       "category": "syllabus",
       "minor": false,
-      "order": 0
+      "order": 1
     },
     {
       "id": "a04ce1c939",
@@ -22,7 +33,7 @@
       "toneLabel": "Important update or correction",
       "category": "syllabus",
       "minor": false,
-      "order": 1
+      "order": 2
     },
     {
       "id": "18eced88dd",
@@ -33,7 +44,7 @@
       "toneLabel": "Important update or correction",
       "category": "resources",
       "minor": false,
-      "order": 2
+      "order": 3
     },
     {
       "id": "a2688365e4",
@@ -44,7 +55,7 @@
       "toneLabel": null,
       "category": "homework",
       "minor": false,
-      "order": 3
+      "order": 4
     },
     {
       "id": "308f067c3c",
@@ -55,7 +66,7 @@
       "toneLabel": null,
       "category": "resources",
       "minor": false,
-      "order": 4
+      "order": 5
     },
     {
       "id": "d2e54b78a9",
@@ -66,7 +77,7 @@
       "toneLabel": null,
       "category": "homework",
       "minor": false,
-      "order": 5
+      "order": 6
     },
     {
       "id": "8197d5d67d",
@@ -77,7 +88,7 @@
       "toneLabel": "Lecture / slides",
       "category": "slides",
       "minor": false,
-      "order": 6
+      "order": 7
     },
     {
       "id": "e0c4a7a384",
@@ -88,7 +99,7 @@
       "toneLabel": "Lecture / slides",
       "category": "slides",
       "minor": false,
-      "order": 7
+      "order": 8
     },
     {
       "id": "b57cbff963",
@@ -99,7 +110,7 @@
       "toneLabel": null,
       "category": "resources",
       "minor": false,
-      "order": 8
+      "order": 9
     },
     {
       "id": "bb4fe47a3c",
@@ -110,7 +121,7 @@
       "toneLabel": null,
       "category": "resources",
       "minor": false,
-      "order": 9
+      "order": 10
     },
     {
       "id": "9dbaa1f8a6",
@@ -121,7 +132,7 @@
       "toneLabel": null,
       "category": "resources",
       "minor": false,
-      "order": 10
+      "order": 11
     },
     {
       "id": "1be9fcd226",
@@ -132,7 +143,7 @@
       "toneLabel": null,
       "category": "resources",
       "minor": false,
-      "order": 11
+      "order": 12
     },
     {
       "id": "d46c0833de",
@@ -143,7 +154,7 @@
       "toneLabel": null,
       "category": "resources",
       "minor": true,
-      "order": 12
+      "order": 13
     },
     {
       "id": "bd76770dcd",
@@ -154,7 +165,7 @@
       "toneLabel": null,
       "category": "resources",
       "minor": true,
-      "order": 13
+      "order": 14
     },
     {
       "id": "62264b34f2",
@@ -165,7 +176,7 @@
       "toneLabel": "Lecture / slides",
       "category": "slides",
       "minor": false,
-      "order": 14
+      "order": 15
     },
     {
       "id": "26fcc3a0b5",
@@ -176,7 +187,7 @@
       "toneLabel": null,
       "category": "resources",
       "minor": false,
-      "order": 15
+      "order": 16
     },
     {
       "id": "4be29a8751",
@@ -187,7 +198,7 @@
       "toneLabel": null,
       "category": "resources",
       "minor": false,
-      "order": 16
+      "order": 17
     },
     {
       "id": "b313a1d599",
@@ -198,7 +209,7 @@
       "toneLabel": null,
       "category": "resources",
       "minor": false,
-      "order": 17
+      "order": 18
     },
     {
       "id": "7997a4177d",
@@ -209,7 +220,7 @@
       "toneLabel": "Important update or correction",
       "category": "homework",
       "minor": false,
-      "order": 18
+      "order": 19
     },
     {
       "id": "3385468a82",
@@ -220,7 +231,7 @@
       "toneLabel": "Superseded (older/delayed version)",
       "category": "homework",
       "minor": false,
-      "order": 19
+      "order": 20
     },
     {
       "id": "1dd3ceaa42",
@@ -231,7 +242,7 @@
       "toneLabel": "Superseded (older version)",
       "category": "homework",
       "minor": false,
-      "order": 20
+      "order": 21
     },
     {
       "id": "bf3f7b5f45",
@@ -242,7 +253,7 @@
       "toneLabel": "Important update or correction",
       "category": "resources",
       "minor": false,
-      "order": 21
+      "order": 22
     },
     {
       "id": "6fd93b47ff",
@@ -253,7 +264,7 @@
       "toneLabel": "Lecture / slides",
       "category": "slides",
       "minor": false,
-      "order": 22
+      "order": 23
     },
     {
       "id": "b119a67269",
@@ -264,7 +275,7 @@
       "toneLabel": "Lecture / slides",
       "category": "slides",
       "minor": false,
-      "order": 23
+      "order": 24
     },
     {
       "id": "ef5bc1f63d",
@@ -275,7 +286,7 @@
       "toneLabel": null,
       "category": "resources",
       "minor": false,
-      "order": 24
+      "order": 25
     },
     {
       "id": "1836828bec",
@@ -286,7 +297,7 @@
       "toneLabel": null,
       "category": "resources",
       "minor": false,
-      "order": 25
+      "order": 26
     },
     {
       "id": "c92d5a2d6c",
@@ -297,7 +308,7 @@
       "toneLabel": null,
       "category": "resources",
       "minor": false,
-      "order": 26
+      "order": 27
     },
     {
       "id": "7de2178411",
@@ -308,7 +319,7 @@
       "toneLabel": null,
       "category": "resources",
       "minor": false,
-      "order": 27
+      "order": 28
     },
     {
       "id": "1cb4fa2ab5",
@@ -319,7 +330,7 @@
       "toneLabel": "External textbook / reference",
       "category": "resources",
       "minor": false,
-      "order": 28
+      "order": 29
     },
     {
       "id": "813fda19a4",
@@ -330,7 +341,7 @@
       "toneLabel": "Important update or correction",
       "category": "resources",
       "minor": false,
-      "order": 29
+      "order": 30
     },
     {
       "id": "82ddde530f",
@@ -341,7 +352,7 @@
       "toneLabel": "Important update or correction",
       "category": "projects",
       "minor": false,
-      "order": 30
+      "order": 31
     },
     {
       "id": "69eba8074f",
@@ -352,7 +363,7 @@
       "toneLabel": "Important update or correction",
       "category": "projects",
       "minor": false,
-      "order": 31
+      "order": 32
     },
     {
       "id": "f73ed48da8",
@@ -363,7 +374,7 @@
       "toneLabel": "Superseded (older/delayed version)",
       "category": "projects",
       "minor": false,
-      "order": 32
+      "order": 33
     },
     {
       "id": "6bc7e21ea4",
@@ -374,7 +385,7 @@
       "toneLabel": "Lecture / slides",
       "category": "slides",
       "minor": false,
-      "order": 33
+      "order": 34
     },
     {
       "id": "0a4e0e5721",
@@ -385,7 +396,7 @@
       "toneLabel": "Important update or correction",
       "category": "resources",
       "minor": false,
-      "order": 34
+      "order": 35
     },
     {
       "id": "544d91c8cf",
@@ -396,7 +407,7 @@
       "toneLabel": "Lecture / slides",
       "category": "slides",
       "minor": false,
-      "order": 35
+      "order": 36
     },
     {
       "id": "912ee69343",
@@ -407,7 +418,7 @@
       "toneLabel": "Lecture / slides",
       "category": "resources",
       "minor": false,
-      "order": 36
+      "order": 37
     },
     {
       "id": "65e856d611",
@@ -418,7 +429,7 @@
       "toneLabel": "Lecture / slides",
       "category": "resources",
       "minor": false,
-      "order": 37
+      "order": 38
     },
     {
       "id": "1e93f0cec9",
@@ -429,7 +440,7 @@
       "toneLabel": "Lecture / slides",
       "category": "resources",
       "minor": false,
-      "order": 38
+      "order": 39
     },
     {
       "id": "82ddde530f",
@@ -440,7 +451,7 @@
       "toneLabel": "Important update or correction",
       "category": "projects",
       "minor": false,
-      "order": 39
+      "order": 40
     },
     {
       "id": "a494d1b6db",
@@ -451,7 +462,7 @@
       "toneLabel": "Important update or correction",
       "category": "resources",
       "minor": false,
-      "order": 40
+      "order": 41
     },
     {
       "id": "534ccecfcd",
@@ -462,7 +473,7 @@
       "toneLabel": "Lecture / slides",
       "category": "slides",
       "minor": false,
-      "order": 41
+      "order": 42
     },
     {
       "id": "fdd2a6db49",
@@ -473,7 +484,7 @@
       "toneLabel": null,
       "category": "homework",
       "minor": false,
-      "order": 42
+      "order": 43
     },
     {
       "id": "d649bcde35",
@@ -484,7 +495,7 @@
       "toneLabel": null,
       "category": "resources",
       "minor": false,
-      "order": 43
+      "order": 44
     },
     {
       "id": "8a5ab2ffb4",
@@ -495,7 +506,7 @@
       "toneLabel": null,
       "category": "slides",
       "minor": false,
-      "order": 44
+      "order": 45
     },
     {
       "id": "d3bd19ce2e",
@@ -506,7 +517,7 @@
       "toneLabel": "Important update or correction",
       "category": "resources",
       "minor": false,
-      "order": 45
+      "order": 46
     },
     {
       "id": "f8e7383551",
@@ -517,7 +528,7 @@
       "toneLabel": "Lecture / slides",
       "category": "slides",
       "minor": false,
-      "order": 46
+      "order": 47
     },
     {
       "id": "a2e28cfa47",
@@ -528,7 +539,7 @@
       "toneLabel": null,
       "category": "resources",
       "minor": false,
-      "order": 47
+      "order": 48
     },
     {
       "id": "4398450b70",
@@ -539,7 +550,7 @@
       "toneLabel": null,
       "category": "resources",
       "minor": false,
-      "order": 48
+      "order": 49
     },
     {
       "id": "0cb8213a3c",
@@ -550,7 +561,7 @@
       "toneLabel": "Important update or correction",
       "category": "projects",
       "minor": false,
-      "order": 49
+      "order": 50
     },
     {
       "id": "295a306dc2",
@@ -561,7 +572,7 @@
       "toneLabel": "Lecture / slides",
       "category": "slides",
       "minor": false,
-      "order": 50
+      "order": 51
     },
     {
       "id": "451280b704",
@@ -572,7 +583,7 @@
       "toneLabel": "Lecture / slides",
       "category": "resources",
       "minor": false,
-      "order": 51
+      "order": 52
     },
     {
       "id": "13a5d9d29d",
@@ -583,7 +594,7 @@
       "toneLabel": "Important update or correction",
       "category": "resources",
       "minor": false,
-      "order": 52
+      "order": 53
     },
     {
       "id": "6b54c04e86",
@@ -594,7 +605,7 @@
       "toneLabel": "Lecture / slides",
       "category": "slides",
       "minor": false,
-      "order": 53
+      "order": 54
     },
     {
       "id": "309f9808af",
@@ -605,7 +616,7 @@
       "toneLabel": "Lecture / slides",
       "category": "resources",
       "minor": false,
-      "order": 54
+      "order": 55
     },
     {
       "id": "41e7ec892b",
@@ -616,7 +627,7 @@
       "toneLabel": "Important update or correction",
       "category": "resources",
       "minor": false,
-      "order": 55
+      "order": 56
     },
     {
       "id": "074bf4b2f7",
@@ -627,7 +638,7 @@
       "toneLabel": null,
       "category": "resources",
       "minor": false,
-      "order": 56
+      "order": 57
     },
     {
       "id": "fc77d901ee",
@@ -638,7 +649,7 @@
       "toneLabel": "Lecture / slides",
       "category": "projects",
       "minor": false,
-      "order": 57
+      "order": 58
     },
     {
       "id": "e4ddfc0eb6",
@@ -649,7 +660,7 @@
       "toneLabel": "Important update or correction",
       "category": "resources",
       "minor": false,
-      "order": 58
+      "order": 59
     },
     {
       "id": "090372a761",
@@ -660,7 +671,7 @@
       "toneLabel": null,
       "category": "homework",
       "minor": false,
-      "order": 59
+      "order": 60
     },
     {
       "id": "a68a0764e6",
@@ -671,7 +682,7 @@
       "toneLabel": "Lecture / slides",
       "category": "slides",
       "minor": false,
-      "order": 60
+      "order": 61
     },
     {
       "id": "19ef1e4175",
@@ -682,7 +693,7 @@
       "toneLabel": "Lecture / slides",
       "category": "slides",
       "minor": false,
-      "order": 61
+      "order": 62
     },
     {
       "id": "a9406c5269",
@@ -693,7 +704,7 @@
       "toneLabel": "Lecture / slides",
       "category": "resources",
       "minor": false,
-      "order": 62
+      "order": 63
     },
     {
       "id": "bbf2555644",
@@ -704,7 +715,7 @@
       "toneLabel": "Lecture / slides",
       "category": "resources",
       "minor": false,
-      "order": 63
+      "order": 64
     },
     {
       "id": "41b665470a",
@@ -715,7 +726,7 @@
       "toneLabel": "Lecture / slides",
       "category": "slides",
       "minor": false,
-      "order": 64
+      "order": 65
     },
     {
       "id": "f76f4a791f",
@@ -726,7 +737,7 @@
       "toneLabel": "Lecture / slides",
       "category": "slides",
       "minor": false,
-      "order": 65
+      "order": 66
     },
     {
       "id": "227ed6f969",
@@ -737,7 +748,7 @@
       "toneLabel": "Important update or correction",
       "category": "resources",
       "minor": false,
-      "order": 66
+      "order": 67
     },
     {
       "id": "20b2538bd3",
@@ -748,7 +759,7 @@
       "toneLabel": "Important update or correction",
       "category": "projects",
       "minor": false,
-      "order": 67
+      "order": 68
     },
     {
       "id": "d192fcb18c",
@@ -759,7 +770,7 @@
       "toneLabel": "Lecture / slides",
       "category": "projects",
       "minor": false,
-      "order": 68
+      "order": 69
     },
     {
       "id": "98f52dfce4",
@@ -770,7 +781,7 @@
       "toneLabel": "Lecture / slides",
       "category": "projects",
       "minor": false,
-      "order": 69
+      "order": 70
     },
     {
       "id": "2d13ba5007",
@@ -781,7 +792,7 @@
       "toneLabel": "External textbook / reference",
       "category": "resources",
       "minor": false,
-      "order": 70
+      "order": 71
     },
     {
       "id": "9e68fb0d84",
@@ -792,7 +803,7 @@
       "toneLabel": "Lecture / slides",
       "category": "slides",
       "minor": false,
-      "order": 71
+      "order": 72
     },
     {
       "id": "a48c09e251",
@@ -803,7 +814,7 @@
       "toneLabel": "Lecture / slides",
       "category": "resources",
       "minor": false,
-      "order": 72
+      "order": 73
     },
     {
       "id": "5a32f4d38b",
@@ -814,7 +825,7 @@
       "toneLabel": null,
       "category": "resources",
       "minor": false,
-      "order": 73
+      "order": 74
     },
     {
       "id": "2404449b76",
@@ -825,7 +836,7 @@
       "toneLabel": null,
       "category": "resources",
       "minor": false,
-      "order": 74
+      "order": 75
     },
     {
       "id": "fdc162b7be",
@@ -836,7 +847,7 @@
       "toneLabel": "Important update or correction",
       "category": "resources",
       "minor": false,
-      "order": 75
+      "order": 76
     },
     {
       "id": "3e297beaf2",
@@ -847,7 +858,7 @@
       "toneLabel": "Important update or correction",
       "category": "resources",
       "minor": false,
-      "order": 76
+      "order": 77
     },
     {
       "id": "cf40f35163",
@@ -858,7 +869,7 @@
       "toneLabel": null,
       "category": "resources",
       "minor": false,
-      "order": 77
+      "order": 78
     },
     {
       "id": "4820aecfb6",
@@ -869,7 +880,7 @@
       "toneLabel": "External textbook / reference",
       "category": "resources",
       "minor": false,
-      "order": 78
+      "order": 79
     },
     {
       "id": "3c99753800",
@@ -880,7 +891,7 @@
       "toneLabel": "External textbook / reference",
       "category": "resources",
       "minor": false,
-      "order": 79
+      "order": 80
     },
     {
       "id": "db1180c08a",
@@ -891,7 +902,7 @@
       "toneLabel": "External textbook / reference",
       "category": "resources",
       "minor": false,
-      "order": 80
+      "order": 81
     },
     {
       "id": "73745b98bd",
@@ -902,7 +913,7 @@
       "toneLabel": "External textbook / reference",
       "category": "resources",
       "minor": false,
-      "order": 81
+      "order": 82
     },
     {
       "id": "f86f78792e",
@@ -913,7 +924,7 @@
       "toneLabel": "External textbook / reference",
       "category": "resources",
       "minor": false,
-      "order": 82
+      "order": 83
     },
     {
       "id": "252fddc483",
@@ -924,7 +935,7 @@
       "toneLabel": "External textbook / reference",
       "category": "resources",
       "minor": false,
-      "order": 83
+      "order": 84
     },
     {
       "id": "9a4c1299c8",
@@ -935,7 +946,7 @@
       "toneLabel": "Lecture / slides",
       "category": "slides",
       "minor": false,
-      "order": 84
+      "order": 85
     },
     {
       "id": "92b14959db",
@@ -946,7 +957,7 @@
       "toneLabel": null,
       "category": "resources",
       "minor": false,
-      "order": 85
+      "order": 86
     },
     {
       "id": "754bbab5a9",
@@ -957,7 +968,7 @@
       "toneLabel": "Lecture / slides",
       "category": "slides",
       "minor": false,
-      "order": 86
+      "order": 87
     },
     {
       "id": "c8129cf264",
@@ -968,7 +979,7 @@
       "toneLabel": null,
       "category": "resources",
       "minor": false,
-      "order": 87
+      "order": 88
     },
     {
       "id": "27e3c01f6d",
@@ -979,7 +990,7 @@
       "toneLabel": null,
       "category": "resources",
       "minor": false,
-      "order": 88
+      "order": 89
     },
     {
       "id": "01cb8b135c",
@@ -990,7 +1001,7 @@
       "toneLabel": "Lecture / slides",
       "category": "slides",
       "minor": false,
-      "order": 89
+      "order": 90
     },
     {
       "id": "ad829c1ecf",
@@ -1001,7 +1012,7 @@
       "toneLabel": "Important update or correction",
       "category": "resources",
       "minor": false,
-      "order": 90
+      "order": 91
     },
     {
       "id": "1f5519834c",
@@ -1012,7 +1023,7 @@
       "toneLabel": "Important update or correction",
       "category": "resources",
       "minor": false,
-      "order": 91
+      "order": 92
     },
     {
       "id": "370c4aa3b8",
@@ -1023,7 +1034,7 @@
       "toneLabel": "Important update or correction",
       "category": "slides",
       "minor": false,
-      "order": 92
+      "order": 93
     },
     {
       "id": "91c91c48ca",
@@ -1034,7 +1045,7 @@
       "toneLabel": "Important update or correction",
       "category": "resources",
       "minor": false,
-      "order": 93
+      "order": 94
     },
     {
       "id": "ec9feda8ae",
@@ -1045,7 +1056,7 @@
       "toneLabel": "Important update or correction",
       "category": "resources",
       "minor": false,
-      "order": 94
+      "order": 95
     },
     {
       "id": "3f696da4ac",
@@ -1056,7 +1067,7 @@
       "toneLabel": "Important update or correction",
       "category": "resources",
       "minor": false,
-      "order": 95
+      "order": 96
     },
     {
       "id": "6879f58320",
@@ -1067,7 +1078,7 @@
       "toneLabel": "External textbook / reference",
       "category": "resources",
       "minor": false,
-      "order": 96
+      "order": 97
     },
     {
       "id": "f7743270a3",
@@ -1078,7 +1089,7 @@
       "toneLabel": "External textbook / reference",
       "category": "resources",
       "minor": false,
-      "order": 97
+      "order": 98
     },
     {
       "id": "3b690d5f99",
@@ -1089,7 +1100,7 @@
       "toneLabel": "Important update or correction",
       "category": "projects",
       "minor": false,
-      "order": 98
+      "order": 99
     },
     {
       "id": "f2898afb1d",
@@ -1100,7 +1111,7 @@
       "toneLabel": "Important update or correction",
       "category": "resources",
       "minor": false,
-      "order": 99
+      "order": 100
     },
     {
       "id": "058531bb08",
@@ -1111,7 +1122,7 @@
       "toneLabel": "External textbook / reference",
       "category": "slides",
       "minor": false,
-      "order": 100
+      "order": 101
     },
     {
       "id": "cc1550cb75",
@@ -1122,7 +1133,7 @@
       "toneLabel": "External textbook / reference",
       "category": "resources",
       "minor": false,
-      "order": 101
+      "order": 102
     },
     {
       "id": "fb30748060",
@@ -1133,7 +1144,7 @@
       "toneLabel": "External textbook / reference",
       "category": "resources",
       "minor": false,
-      "order": 102
+      "order": 103
     },
     {
       "id": "1f28317b31",
@@ -1144,7 +1155,7 @@
       "toneLabel": "External textbook / reference",
       "category": "resources",
       "minor": false,
-      "order": 103
+      "order": 104
     },
     {
       "id": "6e51705cd9",
@@ -1155,7 +1166,7 @@
       "toneLabel": "External textbook / reference",
       "category": "resources",
       "minor": false,
-      "order": 104
+      "order": 105
     },
     {
       "id": "d87f742dce",
@@ -1166,7 +1177,7 @@
       "toneLabel": "External textbook / reference",
       "category": "resources",
       "minor": false,
-      "order": 105
+      "order": 106
     },
     {
       "id": "31536ba1e9",
@@ -1177,7 +1188,7 @@
       "toneLabel": "Important update or correction",
       "category": "resources",
       "minor": false,
-      "order": 106
+      "order": 107
     },
     {
       "id": "d95daab018",
@@ -1188,7 +1199,7 @@
       "toneLabel": "External textbook / reference",
       "category": "resources",
       "minor": false,
-      "order": 107
+      "order": 108
     },
     {
       "id": "2c4a702dab",
@@ -1199,7 +1210,7 @@
       "toneLabel": "External textbook / reference",
       "category": "resources",
       "minor": false,
-      "order": 108
+      "order": 109
     },
     {
       "id": "9cab92c4b0",
@@ -1210,7 +1221,7 @@
       "toneLabel": null,
       "category": "resources",
       "minor": false,
-      "order": 109
+      "order": 110
     },
     {
       "id": "db3fedaa23",
@@ -1221,7 +1232,7 @@
       "toneLabel": "Important update or correction",
       "category": "resources",
       "minor": false,
-      "order": 110
+      "order": 111
     },
     {
       "id": "0aa79f93d8",
@@ -1232,7 +1243,7 @@
       "toneLabel": null,
       "category": "resources",
       "minor": false,
-      "order": 111
+      "order": 112
     },
     {
       "id": "531e0dbdb1",
@@ -1243,7 +1254,7 @@
       "toneLabel": "Important update or correction",
       "category": "resources",
       "minor": false,
-      "order": 112
+      "order": 113
     },
     {
       "id": "e8f9638d70",
@@ -1254,7 +1265,7 @@
       "toneLabel": "Important update or correction",
       "category": "resources",
       "minor": false,
-      "order": 113
+      "order": 114
     },
     {
       "id": "f65448b414",
@@ -1265,7 +1276,7 @@
       "toneLabel": "Important update or correction",
       "category": "resources",
       "minor": false,
-      "order": 114
+      "order": 115
     },
     {
       "id": "565af602ee",
@@ -1276,7 +1287,7 @@
       "toneLabel": "Important update or correction",
       "category": "resources",
       "minor": false,
-      "order": 115
+      "order": 116
     },
     {
       "id": "a4f9fe1b56",
@@ -1287,15 +1298,15 @@
       "toneLabel": "Important update or correction",
       "category": "resources",
       "minor": false,
-      "order": 116
+      "order": 117
     }
   ],
   "syllabus": {
-    "href": "https://www.cs.umb.edu/~hdeblois/cs444/f26/syll444f26oct20REV3POSTED.pdf",
-    "hash": "24a59717d671f5647ea0a2762449aaa8edecc5b6",
-    "revisionLine": "20 Oct 2026 Rev3",
-    "checkedAt": "2026-12-11T03:58:46.137Z"
+    "href": "https://www.cs.umb.edu/~hdeblois/cs444/f26/syll444f26dec10POSTED.pdf",
+    "hash": "e15a9974c613d704460be598218dfaadd3111bf0",
+    "revisionLine": "10 Dec 2026 Rev4",
+    "checkedAt": "2026-12-12T03:50:31.974Z"
   },
-  "syllabusChanged": false,
+  "syllabusChanged": true,
   "scheduleConfirmedFor": "f0cb3660c39af4ad9feddb22f6556cb938e9c179"
 }
